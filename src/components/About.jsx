@@ -5,7 +5,7 @@ const profileTable = `+-------------------+-------------------------------------
 | Attribute         | Value                                             |
 +-------------------+---------------------------------------------------+
 | Name              | Aaron B Mampilly                                  |
-| Focus             | ML/AI Engineering, RAG Systems, Data Analysis     |
+| Focus             | GenAI & LLMs, ML Engineering, Computer Vision      |
 | Location          | Kochi, Kerala, India                              |
 | Current State     | Final-Year B.Tech Student (Graduating 2027)       |
 | Contact           | aaronbmampilly@gmail.com | +91-99612-88421        |
@@ -34,10 +34,12 @@ export default function About() {
         <div className="overflow-x-auto p-6 font-mono text-sm text-ink-soft">
           <Command>cat summary.txt</Command>
           <div className="mt-2 mb-6 leading-relaxed">
-            Final-year B.Tech student in Artificial Intelligence and Data Science with strong
-            foundations in Python, Java, Machine Learning, and Full-Stack Development. Experienced in
-            building AI-powered applications using React, FastAPI, and modern ML frameworks, with a
-            passion for solving real-world problems through scalable software solutions.
+            Final-year B.Tech student in Artificial Intelligence and Data Science with hands-on
+            experience in software development, machine learning, cloud technologies, and backend
+            development. Proficient in Python, SQL, and modern frameworks, with experience building
+            scalable applications, REST APIs, and automation solutions through projects and
+            internships. Passionate about solving real-world problems and developing reliable,
+            high-quality software.
           </div>
 
           <Command>./details.sh</Command>

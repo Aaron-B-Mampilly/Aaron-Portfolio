@@ -30,6 +30,7 @@
   --animate-float: float 6s ease-in-out infinite alternate;
   --animate-pulse-glow: pulse-glow 2s infinite alternate;
   --animate-flow: flowDash 3s infinite linear;
+  --animate-loadbar: loadbar 1.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
 }
 
 @keyframes blink {
@@ -45,6 +46,12 @@
 @keyframes pulse-glow {
   0% { opacity: 0.3; text-shadow: 0 0 2px var(--color-accent); }
   100% { opacity: 1; text-shadow: 0 0 10px var(--color-accent); }
+}
+
+@keyframes loadbar {
+  0% { width: 0%; }
+  55% { width: 72%; }
+  100% { width: 100%; }
 }
 
 @keyframes flowDash {

@@ -1,25 +1,25 @@
 export const projects = [
   {
     visual: 'agents',
-    tech: 'Python / React / FastAPI / LangChain / ChromaDB',
+    tech: 'Python / React.js / FastAPI / LangChain / Ollama / ChromaDB',
     title: 'Multi-Agent AI Meeting Assistant',
     description:
       'An end-to-end intelligent assistant system that streamlines workflow records by deploying collaborative autonomous agents to parse meeting records, cross-verify guidelines, and compose artifacts.',
     features: [
-      'Implemented 9 coordinated agents managing compliance, summary, contradiction checking, and automated follow-ups.',
-      'Built a secure RAG-based search pipeline with ChromaDB and Ollama embeddings.',
+      'Designed a 9-agent AI system automating meeting summarization, action item extraction, compliance checking, and follow-up email generation.',
+      'Implemented a RAG-based pipeline using ChromaDB and Ollama with cross-session memory and a React-FastAPI dashboard for real-time insights.',
     ],
     repoUrl: 'https://github.com/aaron-b-mampilly',
   },
   {
     visual: 'forecast',
     tech: 'Python / Scikit-learn / Streamlit / PostgreSQL / Plotly',
-    title: 'Stock Analytics & Support System',
+    title: 'AI-Powered Stock Analytics and Decision Support System',
     description:
-      'A predictive and visualization platform that captures historical stock files to run pattern matching, predict prices, and output quantitative indicators.',
+      'A predictive and visualization platform that captures historical market data to run pattern matching, forecast prices, and output quantitative indicators.',
     features: [
-      'Utilized time-series forecasting, rolling index metrics, and ML feature tuning with Scikit-learn.',
-      'Engineered an interactive Streamlit UI dashboard with Plotly charts and automated Buy/Hold/Sell advice signals.',
+      'Developed a machine learning platform to predict stock prices using historical market data sourced from Yahoo Finance, applying feature engineering and time-series analysis techniques.',
+      'Created an interactive analytics dashboard visualizing forecasts, technical indicators, and AI-driven Buy/Hold/Sell recommendations.',
     ],
     repoUrl: 'https://github.com/aaron-b-mampilly',
   },

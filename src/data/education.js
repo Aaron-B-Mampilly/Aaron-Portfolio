@@ -9,8 +9,8 @@ Executing query ...
 | Degree                   | Institution           | Period      | Score/CGPA   |
 +--------------------------+-----------------------+-------------+--------------+
 | B.Tech, AI & Data Sci    | Karunya Institute KITS| 2023 - 2027 | CGPA 8.01/10 |
-| CBSE Class XII (Science) | Rajagiri Public School| 2021 - 2023 | 80.00% Score |
-| CBSE Class X             | Rajagiri Public School| 2019 - 2021 | 83.00% Score |
+| CBSE Class XII (Science) | Rajagiri Public School| 2022 - 2023 | 80.00% Score |
+| CBSE Class X             | Rajagiri Public School| 2020 - 2021 | 83.00% Score |
 +--------------------------+-----------------------+-------------+--------------+
 (3 rows returned)`,
   },
