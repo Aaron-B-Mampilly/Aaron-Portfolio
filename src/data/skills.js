@@ -1,0 +1,76 @@
+export const skills = [
+  {
+    icon: '⚡',
+    title: 'Languages',
+    tags: ['Python', 'Java', 'C', 'SQL'],
+  },
+  {
+    icon: '🧠',
+    title: 'AI & Data Science',
+    tags: [
+      'Machine Learning',
+      'Data Analysis',
+      'Data Cleaning',
+      'ETL Pipelines',
+      'Data Visualization',
+      'Feature Engineering',
+      'Time Series Analysis',
+    ],
+  },
+  {
+    icon: '⚙️',
+    title: 'Libraries & Dev',
+    tags: [
+      'Pandas',
+      'NumPy',
+      'Matplotlib',
+      'Seaborn',
+      'Scikit-learn',
+      'TensorFlow',
+      'PyTorch',
+      'XGBoost',
+    ],
+  },
+  {
+    icon: '🌐',
+    title: 'Web Technologies',
+    tags: [
+      'React.js',
+      'FastAPI',
+      'Flask',
+      'Streamlit',
+      'REST APIs',
+      'HTML5 / CSS3',
+      'Tailwind CSS',
+    ],
+  },
+  {
+    icon: '📁',
+    title: 'Databases',
+    tags: ['MySQL', 'PostgreSQL', 'MongoDB'],
+  },
+  {
+    icon: '🛠️',
+    title: 'Tools & Infrastructure',
+    tags: [
+      'Git & GitHub',
+      'VS Code',
+      'Jupyter / Colab',
+      'Kaggle',
+      'Tableau',
+      'Azure AI',
+      'Ollama',
+    ],
+  },
+  {
+    icon: '💻',
+    title: 'Core Computer Science',
+    tags: [
+      'Data Structures & Algorithms',
+      'OOP',
+      'DBMS',
+      'Operating Systems',
+      'Computer Networks',
+    ],
+  },
+]
